@@ -1,26 +1,26 @@
-# Estrutura-de-Projeto-EJEM
+## Estrutura de Projeto EJEM
 
-## Estrutura de Pastas
+# Estrutura de Pastas
 
-Estrutura-de-Projeto-EJEM/
-├── backend/                  # DRF
-│   ├── config/               # Configurações centrais (settings.py, urls.py, wsgi/asgi, tanto faz)
-│   ├── apps/
-│   │   ├── users/            # Autenticação, perfis e permissões
-│   │   └── core/             # Regras de negócio principais (models, serializers, views, urls e outras coisas)
-│   ├── manage.py
-│   └── requirements.txt
-├── frontend/                 # Next.js (React)
-│   ├── src/
-│   │   ├── app/              # Rotas e páginas
-│   │   ├── components/       # Componentes reutilizáveis de interface
-│   │   ├── services/         # Chamadas HTTP para a API do DRF
-│   │   └── types/            # Tipagens TypeScript
-│   └── package.json
-├── docs/                     # Contratos de API, setup local e manuais de uso
-├── .env.example              # Modelo de variáveis de ambiente (pra saberem as chaves que eles precisam e colocarem depois no .env)
-├── .gitignore
-└── README.md
+    Estrutura-de-Projeto-EJEM/
+    ├── backend/                  # DRF
+    │   ├── config/               # Configurações centrais (settings.py, urls.py, wsgi/asgi, tanto faz)
+    │   ├── apps/
+    │   │   ├── users/            # Autenticação, perfis e permissões
+    │   │   └── core/             # Regras de negócio principais (models, serializers, views, urls e outras coisas)
+    │   ├── manage.py
+    │   └── requirements.txt
+    ├── frontend/                 # Next.js (React)
+    │   ├── src/
+    │   │   ├── app/              # Rotas e páginas
+    │   │   ├── components/       # Componentes reutilizáveis de interface
+    │   │   ├── services/         # Chamadas HTTP para a API do DRF
+    │   │   └── types/            # Tipagens TypeScript
+    │   └── package.json
+    ├── docs/                     # Contratos de API, setup local e manuais de uso
+    ├── .env.example              # Modelo de variáveis de ambiente (pra saberem as chaves que eles precisam e colocarem depois no .env)
+    ├── .gitignore
+    └── README.md
 
 # Responsabilidade de Cada Parte
     
